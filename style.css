@@ -1,0 +1,280 @@
+/* 1. Har page ka rang, font aur size */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #0b1931;
+    color: #f9f6ef;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+}
+
+header, main, footer {
+    width: 88%;
+    max-width: 1180px;
+    margin: auto;
+}
+
+main {
+    padding: 58px 0;
+    min-height: 76vh;
+}
+
+/* 2. Header mein logo left aur menu right */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 24px 0;
+    border-bottom: 1px solid #34425a;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: bold;
+    line-height: normal;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+    font-size: 15px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #f6c67e;
+}
+
+/* Jis page par hain uske link ke neeche line */
+.active {
+    color: #f6c67e;
+    border-bottom: 2px solid;
+}
+
+/* 3. Headings aur paragraphs */
+h1, h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    line-height: 1.06;
+    margin: 0;
+    margin-bottom: 22px;
+}
+
+h1 {
+    font-size: 64px;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+p, li {
+    color: #c5d1e2;
+}
+
+span {
+    color: #f6c67e;
+}
+
+.label {
+    color: #f6c67e;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+ul, ol {
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+/* 4. Home page ki photo */
+.hero {
+    background-color: #0b1931;
+
+    /* Pehli layer navy se transparent hoti hai. Neeche photo hai. */
+    background-image:
+        linear-gradient(to right, #0b1931 43%, transparent 66%),
+        url("media/portrait.webp");
+
+    /* cover gradient ke liye hai. Photo ki width 57% hai. */
+    background-size: cover, 57% auto;
+    background-position: right top;
+    background-repeat: no-repeat;
+    padding: 2% 0;
+    border-radius: 20px;
+}
+
+/* Text ko left side tak rakho */
+.hero p {
+    max-width: 44%;
+}
+
+.hero h1 {
+    max-width: 48%;
+    font-size: 6.4vw;
+}
+
+/* Bari screen par naam ka size 86px se zyada na ho */
+@media (min-width: 1344px) {
+    .hero h1 {
+        font-size: 86px;
+    }
+}
+
+/* Chaudhary ko agli line par likho */
+.hero span {
+    display: block;
+    font-style: italic;
+}
+
+/* 5. Home ka link aur Contact ka submit button */
+.button, button {
+    display: inline-block;
+    background-color: #f6c67e;
+    color: #0b1931;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: normal;
+    border: none;
+    border-radius: 7px;
+    padding: 16px 24px;
+    margin-top: 14px;
+    margin-right: 18px;
+    cursor: pointer;
+}
+
+.button:hover, button:hover {
+    background-color: white;
+    color: #0b1931;
+}
+
+/* 6. Cards ka design */
+section, form, figure {
+    margin: 0;
+    background-color: #142846;
+    border: 1px solid #314562;
+    border-radius: 16px;
+    padding: 26px;
+    min-width: 0;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* About, Growth aur Contact par do hisse saath rakho */
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.row img, .row section, .row form {
+    width: 48%;
+}
+
+/* 7. Interests aur Talents mein teen barabar columns */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 22px;
+}
+
+/* Gallery mein sirf do columns */
+.photos {
+    grid-template-columns: 1fr 1fr;
+}
+
+figure img {
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+/* 8. Contact form mein likhne ki jagah */
+input, textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    border: none;
+    border-radius: 6px;
+}
+
+/* 9. Page ke neeche naam aur agla link */
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    border-top: 1px solid #34425a;
+    padding: 22px 0;
+    font-size: 14px;
+    color: #c5d1e2;
+}
+
+/* 10. Chhoti screen par layout badlo */
+@media (max-width: 1000px) {
+    header, .row {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    main {
+        padding: 26px 0;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .row img, .row section, .row form {
+        width: 100%;
+    }
+
+    /* Mobile par photo upar aur text neeche */
+    .hero {
+        background-image:
+            linear-gradient(transparent 60vw, #0b1931 85vw),
+            url("media/portrait.webp");
+        background-size: cover, 100% auto;
+        padding-top: 74vw;
+    }
+
+    .hero p {
+        max-width: 100%;
+    }
+
+    h1, .hero h1 {
+        max-width: 100%;
+        font-size: 12vw;
+    }
+}

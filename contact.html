@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Me | Muhammad Sayem Chaudhary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html">MSC<span>.</span></a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="interests.html">Interests</a>
+            <a href="talents.html">Talents</a>
+            <a href="growth.html">Growth</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html" class="active">Contact Me</a>
+        </nav>
+    </header>
+
+    <main>
+        <p class="label">Contact me</p>
+        <h1>Let’s talk</h1>
+        <div class="row">
+            <section>
+                <h2>Muhammad Sayem Chaudhary</h2>
+                <p>Have a question about a project or an idea for a collaboration?</p>
+                <a href="mailto:sayem@example.com">sayem@example.com</a>
+                <p>Demo address. Replace it before sending. The form opens your email app so you can review the message.</p>
+            </section>
+            <form action="mailto:sayem@example.com" method="post" enctype="text/plain">
+                <label for="visitor">Your name</label>
+                <input id="visitor" name="visitor" type="text" required>
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" required>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+                <button type="submit">Open email draft →</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <small>© Muhammad Sayem Chaudhary</small>
+        <a href="index.html">Home →</a>
+    </footer>
+</body>
+</html>
